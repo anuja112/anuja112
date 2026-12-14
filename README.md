@@ -12,7 +12,7 @@
 
 <img align="right" src="./assets/anuja-illustration.png" width="280" alt="Developer illustration"/>
 
-### 🚀 About Me
+### About Me
 
 A developer with a strong inclination towards **backend development and Artificial Intelligence**, currently expanding my skills in **Generative AI, Machine Learning, and Agentic AI**. I enjoy building practical applications, exploring emerging technologies, and solving real-world problems through code.
 
@@ -20,25 +20,31 @@ A developer with a strong inclination towards **backend development and Artifici
 
 ---
 
-### 🔭 Currently Working On
+### Currently Working On
 
-**Infera:** A document intelligence platform for question answering over custom documents.
+**[LazyTriage](#)**: a GitHub agent that turns issues into merge-ready PRs.
 
-- Hybrid retrieval combining semantic and keyword search
-- Cross-encoder reranking for more relevant results
-- LLM-powered answer generation
-- FastAPI backend with a Streamlit frontend
+- Using TypeScript, Node.js, the GitHub API and the Cursor Agent SDK
+- Running all answers through my own trained model with no external LLM API calls
+- Reading issues, scoping the change and picking the right files to touch
+- Implementing the fix with tests, then opening a PR with a clear summary
+- Handling review feedback in-thread so the PR stays ready to merge
 
-### 🌱 Currently Learning
+**[GeoVision](#)**: satellite green-cover mapping for Kolkata wards and years.
 
-- Generative AI and Agentic AI
-- RAG and advanced retrieval techniques
-- Machine Learning and practical AI applications
-- Backend architecture and scalable systems
+- Using Python, Google Earth Engine, Streamlit and scikit-learn / PyTorch
+- Building NDVI / vegetation layers from Earth Engine imagery
+- Training and evaluating a green-cover model on labeled tiles
+
+### Currently Learning
+
+- **AI/ML fundamentals** and their practical application
+- **Retrieval-Augmented Generation (RAG)** and techniques to improve accuracy
+- **Backend engineering practices**: clean architecture, testing, and production readiness
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <div align="center">
 
@@ -48,7 +54,7 @@ A developer with a strong inclination towards **backend development and Artifici
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
 
@@ -68,7 +74,7 @@ A developer with a strong inclination towards **backend development and Artifici
 
 ---
 
-### 🌐 Connect With Me
+### Connect With Me
 
 <div align="center">
 
